@@ -811,3 +811,7 @@ worshiper=worshipper
 worshiping=worshipping
 yodeled=yodelled
 yodeling=yodelling
+mom=mum
+moms=mums
+mommy=mummy
+mommies=mummies
